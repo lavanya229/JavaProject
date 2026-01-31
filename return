@@ -1,0 +1,10 @@
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+user.name=lavanya229
+user.email=lavanyarj.2508@gmail.com
+remote.origin.url=https://github.com/lavanya229/JavaProject.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
